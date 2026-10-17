@@ -4,6 +4,7 @@
 
 - 🎓 **所属:** 愛媛大学 人工知能研究室
 - 📫 **E-mail:** takubo@ai.cs.ehime-u.ac.jp
+- 👀 **プロフィール:** https://mao-takubo.github.io/ 
 - 🌱 **研究分野:** 機械翻訳，強化学習，形態素解析等
 
 ---
